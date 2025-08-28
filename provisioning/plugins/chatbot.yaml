@@ -1,0 +1,7 @@
+apiVersion: 1
+
+apps:
+  - type: parkar-vectorchatbot-app
+    name: parkar-vectorchatbot-app
+    enabled: true
+    pinned: true

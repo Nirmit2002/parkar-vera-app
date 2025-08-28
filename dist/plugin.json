@@ -1,0 +1,56 @@
+{
+    "$schema": "https://raw.githubusercontent.com/grafana/grafana/main/docs/sources/developers/plugins/plugin.schema.json",
+    "type": "app",
+    "name": "Vector Chatbot",
+    "id": "parkar-vectorchatbot-app",
+    "backend": true,
+    "executable": "gpx_vector_chatbot",
+    "autoEnabled": true,
+    "preload": true,
+    "info": {
+        "keywords": [
+            "chatbot",
+            "AI",
+            "assistant",
+            "app"
+        ],
+        "description": "Grafana app plugin with floating AI chatbot and settings page.",
+        "author": {
+            "name": "Parkar"
+        },
+        "logos": {
+            "small": "img/logo.svg",
+            "large": "img/logo.svg"
+        },
+        "version": "1.0.0",
+        "updated": "2025-07-06"
+    },
+    "includes": [
+        {
+            "type": "page",
+            "name": "Home",
+            "path": "/a/parkar-vectorchatbot-app/one",
+            "addToNav": true,
+            "defaultNav": true
+        },
+        {
+            "type": "page",
+            "name": "Chatbot Settings",
+            "path": "/a/parkar-vectorchatbot-app/settings",
+            "addToNav": true
+        },
+        {
+            "type": "page",
+            "icon": "cog",
+            "name": "Configuration",
+            "path": "/plugins/parkar-vectorchatbot-app",
+            "role": "Admin",
+            "addToNav": true
+        }
+    ],
+    "dependencies": {
+        "grafanaDependency": ">=10.4.0",
+        "plugins": []
+    },
+    "buildMode": "development"
+}
